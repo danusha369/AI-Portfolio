@@ -37,7 +37,7 @@ const projects = [
       "A premium-feeling budget and net worth dashboard designed to help users track spending, wealth, and progress with clarity.",
     impact: "Turns personal finance behaviour into a simple visual operating system.",
     tags: ["Google Sheets", "Dashboard", "Automation", "Product Design"],
-    link: "https://chatgpt.com/g/g-69ed6a2b5d148191bdd398f7adcb5d4e-mandarin-travel-coach",
+    link: "#",
     featured: true,
   },
   {
@@ -49,7 +49,7 @@ const projects = [
       "A collection of task-specific GPTs for sales prep, finance content, interview practice, travel planning, and personal productivity.",
     impact: "Reusable AI assistants that compress repetitive thinking and improve output quality.",
     tags: ["GPTs", "Prompt Design", "Productivity", "Knowledge Work"],
-    link: "#",
+    link: "https://chatgpt.com/g/g-69ed6a2b5d148191bdd398f7adcb5d4e-mandarin-travel-coach",
     featured: false,
   },
   {
